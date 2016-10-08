@@ -31,3 +31,22 @@
 
     ![](http://i.imgur.com/lzIwK2p.png) ![](http://i.imgur.com/phLn1Eh.png)  
 ![](http://i.imgur.com/DTQjBGo.png)      ![](http://i.imgur.com/Hdin9Y3.png)  
+
+##New Arrow Types
+
+* Fire arrows: Arrows that are on fire. They light blocks and entities on fire after a fraction of a second, then burn away - **WIP**.
+* Impact explosive arrow: Explodes on impact with the ground or a mob. The explosion is quite small.  
+
+    ![](http://i.imgur.com/vd9amNz.png)
+
+* Timed explosive arrow: Explodes somewhere around 1.5 seconds after being fired. The explosion is almost the size of a creeper explosion, and is quite deadly. These arrows do not stick in entities, but bounce off.  
+
+    ![](http://i.imgur.com/pskOE1A.png)
+
+* Ender arrow: This arrow teleports whoever shoots it to where it lands. By default, these arrows will load chunks around them so they continue to fly until they land.  
+
+    ![](http://i.imgur.com/IgkV7sB.png)
+
+* Torch arrow (**OICM**): Unlike the usual torch arrows,these will place torches wherever on a block the arrow lands. Multiple torches can go in one block. _The torches created will interact with liquids and pistons the same as normal torches, though if a torch arrow lands in water, it shouldn't place a torch, but instead drop a torch item._
+
+* Drill arrows (**OICM**): These will break through six blocks of stone. They use the effectiveness of a pickaxe to find out how many blocks to go through. When they are picked up after being fired, their flint drill heads will be broken and they'll have to be crafted again to get back a working drill arrow. _If they hit a mob, they'll cause damage to it and pass through, possibly damaging another mob or breaking a block or two._
