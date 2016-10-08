@@ -6,8 +6,7 @@
 
 * All arrows are able to be turned into splitting arrows that can split into a number of arrows between 2 and 15 (inclusive).
 
-* An archer's quiver that can hold up to 64 items in 16-sized stacks (allowing you to have multiple types of arrows per quiver). It comes with it's own hotbar overlay that is located at the top of your screen, as well as a custom model that is rendered on your belt or back, depending on how you toggle it with a designated hotkey. The quiver also has it's own inventory GUI that can be opened by right-clicking while holding a quiver. It allows you to place arrows in your quivers. The quivers can be dyed in any colour available in-game.
-
+* An archer's quiver that can hold up to 64 items in 16-sized stacks, allowing you to have multiple types of arrows per quiver.
 
 ##New Bow Types
 
@@ -42,3 +41,23 @@
 * <details><summary> ![](http://i.imgur.com/X24XfQe.png) Torch arrow (**OICM**): Unlike the usual torch arrows,these will place torches wherever on a block the arrow lands. Multiple torches can go in one block. _The torches created will interact with liquids and pistons the same as normal torches, though if a torch arrow lands in water, it shouldn't place a torch, but instead drop a torch item._</summary></details>
 
 * <details><summary> ![](http://i.imgur.com/uNGaiZM.png) Drill arrows (**OICM**): These will break through six blocks of stone. They use the effectiveness of a pickaxe to find out how many blocks to go through. When they are picked up after being fired, their flint drill heads will be broken and they'll have to be crafted again to get back a working drill arrow. _If they hit a mob, they'll cause damage to it and pass through, possibly damaging another mob or breaking a block or two._</summary></details>
+
+##Archer's Quiver
+
+![](http://i.imgur.com/81eLYir.png)
+
+* <details><summary>Hold up to 64 items in 16-sized stacks and has a unique recipe.</summary>  
+![](http://i.imgur.com/1G6J5zt.png)</details>
+
+* <details><summary>It comes with it's own hotbar overlay that is located at the top of your screen.</summary>  
+![](http://i.imgur.com/8qkqkUc.png)</details>
+
+* <details><summary>As well as a custom model that is rendered on your belt or back, depending on how you toggle it with a designated hotkey.</summary>  
+![](http://i.imgur.com/92n5YGp.png)</details>
+
+* <details><summary>The quiver also has it's own inventory GUI that can be opened by right-clicking while holding a quiver. It allows you to place arrows in your quivers.</summary>  
+![](http://i.imgur.com/Pgqypw2.png)</details>
+
+* <details><summary>The item can be dyed in any colour available in-game.</summary><details><summary>_First, dye a plain quiver (it must be empty) white with this recipe using bone meal:_</summary> ![](http://i.imgur.com/XKxlzRo.png)</details>
+<details><summary>_Then dye it whatever color you want it to be using the same recipe:_</summary> 
+![](http://i.imgur.com/5jV2M30.png)</detail></details>
