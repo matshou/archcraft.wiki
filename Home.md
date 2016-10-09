@@ -1,3 +1,5 @@
+_**Note:** Not all features from the original mod are going to be included here and you will definitely see some new ones as well. This is done to help build upon and improve the original mod, removing features will be avoided whenever possible in favour of adding them as a "creative mode only" feature. Remember to click on each list entry to reveal recipes and other hidden content._
+
 ##Planned Mod Features
 
 * When a bow from this mod breaks, it turns into an unstrung bow which can be pulled back like a normal bow to be re-stringed. This process consumes three string from your inventory. Enchantments are lost when this happens.
