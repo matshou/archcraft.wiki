@@ -12,7 +12,7 @@ _**Note:** Not all features from the original mod are going to be included here 
 
 ##New Bow Types
 
-* <details><summary>![](http://i.imgur.com/HZLELAe.png) Normal bow: This bow is basically the same as the vanilla bow.</summary>  
+* <details><summary>![](http://i.imgur.com/HZLELAe.png) Regular bow: This bow is basically the same as the vanilla bow.</summary>  
 ![](http://i.imgur.com/nAWEGCR.png)</details>  
 
 * <details><summary>![](http://i.imgur.com/iw0pSxu.png) Recurve bow: This bow fires faster arrows than the normal bow, has less durability and takes longer to pull back.</summary>  
