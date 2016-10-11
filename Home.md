@@ -15,7 +15,7 @@ _**Note:** Not all features from the original mod are going to be included here 
 * <details><summary>![](http://i.imgur.com/HZLELAe.png) Regular bow: This bow is basically the same as the vanilla bow.</summary>  
 ![](http://i.imgur.com/nAWEGCR.png)</details>  
 
-* <details><summary>![](http://i.imgur.com/iw0pSxu.png) Recurve bow: This bow fires faster arrows than the normal bow, has less durability and takes longer to pull back.</summary>  
+* <details><summary>![](http://i.imgur.com/iw0pSxu.png) Recurve bow: This bow stores more energy and delivers energy more efficiently. Compared to the regular bow it fires faster arrows, takes longer to pull back, has less durability and deals more damage.</summary>
 ![](http://i.imgur.com/Atj3lQa.png)</details>  
 
 * <details><summary>![](http://i.imgur.com/8tZ25Nb.png) Longbow: The longbow is the longest-range bow in this mod. It fires much faster arrows than the normal bow, has the same durability, and takes much longer to pull back.</summary>  
