@@ -1,5 +1,3 @@
-_**Note:** Not all features from the original mod are going to be included here and you will definitely see some new ones as well. This is done to help build upon and improve the original mod, removing features will be avoided whenever possible in favour of adding them as a "creative mode only" feature. Remember to click on each list entry to reveal recipes and other hidden content._
-
 ##Planned Mod Features
 
 * When a bow from this mod breaks, it turns into an unstrung bow which can be pulled back like a normal bow to be re-stringed. This process consumes three string from your inventory. Enchantments are lost when this happens.
@@ -12,21 +10,15 @@ _**Note:** Not all features from the original mod are going to be included here 
 
 ##New Bow Types
 
-* <details><summary>![](http://i.imgur.com/HZLELAe.png) Simple/Self bow: This bow is basically the same as the vanilla bow.</summary>  
-![](http://i.imgur.com/nAWEGCR.png)</details>  
+* ![](http://i.imgur.com/HZLELAe.png) Simple/Self bow: This bow is basically the same as the vanilla bow.
 
-* <details><summary>![](http://i.imgur.com/iw0pSxu.png) Recurve bow: This bow stores more energy and delivers energy more efficiently. Compared to the regular bow it fires faster arrows, takes longer to pull back, has less durability and deals more damage.</summary>
-![](http://i.imgur.com/Atj3lQa.png)</details>  
+* ![](http://i.imgur.com/iw0pSxu.png) Recurve bow: This bow stores more energy and delivers energy more efficiently. Compared to the regular bow it fires faster arrows, takes longer to pull back, has less durability and deals more damage.
 
-* <details><summary>![](http://i.imgur.com/8tZ25Nb.png) Longbow: The longbow is the longest-range bow in this mod. It fires much faster arrows than the normal bow, has the same durability, and takes much longer to pull back.</summary>  
-![](http://i.imgur.com/PkORifJ.png)</details>
+* ![](http://i.imgur.com/8tZ25Nb.png) Longbow: The longbow is the longest-range bow in this mod. It fires much faster arrows than the normal bow, has the same durability, and takes much longer to pull back.
 
-* <details><summary>![](http://i.imgur.com/bXzpKi8.png) Yumi: Has the same durability as the normal bow, higher power/range than the recurve bow, and takes a bit less long to pull back than the longbow. Its stats are basically between the recurve bow and the longbow, except its durability is the same as the longbow and normal bow.</summary>  
-![](http://i.imgur.com/3IUTR6z.png)</details>
+* ![](http://i.imgur.com/bXzpKi8.png) Yumi: Has the same durability as the normal bow, higher power/range than the recurve bow, and takes a bit less long to pull back than the longbow. Its stats are basically between the recurve bow and the longbow, except its durability is the same as the longbow and normal bow.
 
-* <details><summary>![](http://i.imgur.com/1FL4c4m.png) Composite bow: The composite bow is the fastest-firing bow (in rate of fire) of them all. The crafting recipe is the most complicated, too. To craft it, you'll need two rotten flesh, a water bottle, a bone, a stick, a piece of leather, and three string. The crafting recipes using all these items are below.</summary>  
-![](http://i.imgur.com/lzIwK2p.png) ![](http://i.imgur.com/phLn1Eh.png)  
-![](http://i.imgur.com/DTQjBGo.png) ![](http://i.imgur.com/Hdin9Y3.png)</details>
+* ![](http://i.imgur.com/1FL4c4m.png) Composite bow: The composite bow is the fastest-firing bow (in rate of fire) of them all. The crafting recipe is the most complicated, too. To craft it, you'll need two rotten flesh, a water bottle, a bone, a stick, a piece of leather, and three string. The crafting recipes using all these items are below.
 
 ##New Arrow Types
 
