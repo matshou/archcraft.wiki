@@ -14,15 +14,15 @@
 
 ##New Bow Types
 
-* ![](http://i.imgur.com/HZLELAe.png) Simple/Self bow: This bow is basically the same as the vanilla bow.
+* ![](http://i.imgur.com/HZLELAe.png) **Simple/Self bow**: This bow is similar to the vanilla bow, however it has a drastically lower durability level.
 
-* ![](http://i.imgur.com/iw0pSxu.png) Recurve bow: This bow stores more energy and delivers energy more efficiently. Compared to the regular bow it fires faster arrows, takes longer to pull back, has less durability and deals more damage.
+* ![](http://i.imgur.com/iw0pSxu.png) **Recurve bow**: This bow stores more energy and delivers energy more efficiently. Compared to the self bow it fires faster arrows, takes longer to pull back, has more durability and deals more damage. However, it's a bit more difficult to craft.
 
-* ![](http://i.imgur.com/8tZ25Nb.png) Longbow: The longbow is the longest-range bow in this mod. It fires much faster arrows than the normal bow, has the same durability, and takes much longer to pull back.
+* ![](http://i.imgur.com/8tZ25Nb.png) **Longbow**: The longbow is the longest-range bow in this mod. It fires much faster arrows than the normal bow, has the same durability, and takes much longer to pull back.
 
-* ![](http://i.imgur.com/bXzpKi8.png) Yumi: Has the same durability as the normal bow, higher power/range than the recurve bow, and takes a bit less long to pull back than the longbow. Its stats are basically between the recurve bow and the longbow, except its durability is the same as the longbow and normal bow.
+* ![](http://i.imgur.com/bXzpKi8.png) **_(WIP)_ Yumi**: Has the same durability as the normal bow, higher power/range than the recurve bow, and takes a bit less long to pull back than the longbow. Its stats are basically between the recurve bow and the longbow, except its durability is the same as the longbow and normal bow.
 
-* ![](http://i.imgur.com/1FL4c4m.png) Composite bow: The composite bow is the fastest-firing bow (in rate of fire) of them all. The crafting recipe is the most complicated, too. To craft it, you'll need two rotten flesh, a water bottle, a bone, a stick, a piece of leather, and three string. The crafting recipes using all these items are below.
+* ![](http://i.imgur.com/1FL4c4m.png) **_(WIP)_ Composite bow**: The composite bow is the fastest-firing bow (in rate of fire) of them all. The crafting recipe is the most complicated, too. To craft it, you'll need two rotten flesh, a water bottle, a bone, a stick, a piece of leather, and three string. The crafting recipes using all these items are below.
 
 ##New Arrow Types
 
