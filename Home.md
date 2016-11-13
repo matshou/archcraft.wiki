@@ -1,6 +1,6 @@
 ##Implemented Mod Features
 
-* Each bow now uses a **bowstring**, that will get damaged with every shot. The bowstring has a small chance _(increasing with item damage)_ of snapping every time the bow is shot. When the bow breaks, the damaged bowstring will be added to your inventory, and you can use it to craft another bow.
+* Each bow now uses a **bowstring**, that will get damaged with every shot. The bowstring has a small chance _(increasing with item damage)_ of snapping every time the bow is shot. When the bowstring or your bow breaks, the bow body or the remaining bowstring will be added to your inventory, and you can use it to craft another bow. 
 
 * Bows can be equipped with **leather and woollen grips**, that increase the item's aesthetic appeal. The woollen grips are available in 16 different dye colours. The individual grip colour depends on which wool was used to craft them.
 
